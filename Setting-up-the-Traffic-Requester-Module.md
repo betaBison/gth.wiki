@@ -2,7 +2,7 @@
 
 1. Install dependencies: `pip3 install pandas PyGithub`
 2. Go through the steps on [Github's official documentation](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/creating-a-personal-access-token) to create a personal access token. The token only needs the "repo" scope (top of the list).
-3. Paste your personal access token into the [config/settings.ini](https://github.com/betaBison/gth/blob/master/config/settings.ini). Example:
+3. Paste your personal access token into the [config/settings.ini](https://github.com/betaBison/gth/blob/main/config/settings.ini). Example:
       ```
       [authorization]
       # authorization code from github oauth
