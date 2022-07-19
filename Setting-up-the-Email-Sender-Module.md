@@ -1,6 +1,6 @@
 ## Installation Instructions:
 1. Install dependencies: `pip3 install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib`
-2. Follow Google's Gmail API [official documentation](https://developers.google.com/gmail/api/quickstart/python) to Turn on/Enable the Gmail API for your account.
+2. Follow Google's Gmail API [official documentation](https://developers.google.com/gmail/api/quickstart/python) to Turn on/Enable the Gmail API for your account. You'll need to create a project (or use an existing one), enable the Gmail API for that project, and then create an Oauth client ID. Add the following scopes to the Gmail API: "Gmail API: ../auth/gmail.send Send email on your behalf". There are a lot of possible scopes, but you only need this one. Since you're also just sending emails, feel free to use any google account, it doesn't have to read emails or interact in any other way.
 3. Download and save the `credentials.json` file that the previous step creates to the `config/` directory in this project.
 4. Update the desired receiver of the email in the [config/settings.ini](https://github.com/betaBison/gth/blob/main/config/settings.ini) file. Example:
       ```
